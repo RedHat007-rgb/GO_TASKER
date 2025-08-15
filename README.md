@@ -40,7 +40,7 @@ go-tasker/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/sriniously/go-tasker.git
+git clone https://github.com/RedHat007-rgb/GO_TASKER.git
 cd go-tasker
 ```
 
